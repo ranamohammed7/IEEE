@@ -32,6 +32,13 @@ HTTP Method : Get
 
 HTTP Status Code : 200 OK
 
+------------------
+
+# Databases 
+
+<img width="1511" height="730" alt="image" src="https://github.com/user-attachments/assets/d1005298-54d2-4c96-a856-ea5476c57668" />
+
+
 
 
 
