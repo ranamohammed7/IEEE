@@ -5,6 +5,13 @@
 
 [View Python Code](Question1.py)
 
+##Q2:
+
+<img width="890" height="283" alt="image" src="https://github.com/user-attachments/assets/013a5097-e0e3-4bb2-b3bc-b3000c35e2f7" />
+
+###3-Array
+
+
 
 
 
