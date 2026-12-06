@@ -28,7 +28,7 @@ End-User : Me
 
 Q2:
 
-HTTP Method : Get
+HTTP Method : GET
 
 HTTP Status Code : 200 OK
 
