@@ -20,7 +20,7 @@ Q1:
 
 Client : Google Chrome
 
-Server : Google.com
+Server : Google Server
 
 End-User : Me
 
