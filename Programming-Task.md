@@ -18,19 +18,19 @@ Q2:
 # HTTP & Network
 Q1:
 
-Client: Google Chrome
+Client : Google Chrome
 
-Server: Google.com
+Server : Google.com
 
-End-User: Me
+End-User : Me
 
 -------------------------------------------------
 
 Q2:
 
-HTTP Method: Get
+HTTP Method : Get
 
-HTTP Status Code: 200 OK
+HTTP Status Code : 200 OK
 
 
 
